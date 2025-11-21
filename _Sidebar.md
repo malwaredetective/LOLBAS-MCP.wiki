@@ -1,5 +1,5 @@
 ### Home
-- [LOLBAS-MCP | Wiki](home)
+- [LOLBAS-MCP](home)
 
 ### MCP Clients
 - [5ire](5ire)
