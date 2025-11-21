@@ -1,3 +1,6 @@
+### MCP Clients
+- [5ire](5ire)
+
 ### **MCP Tools**
 - [list_binaries](list_binaries)
 - [list_categories](list_categories)
