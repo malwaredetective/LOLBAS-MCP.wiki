@@ -1,3 +1,6 @@
+### LOLBAS-MCP-Wiki
+-[home](home)
+
 ### MCP Clients
 - [5ire](5ire)
 
