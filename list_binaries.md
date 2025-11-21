@@ -6,6 +6,6 @@ Within your preferred MCP Client, the following prompts will automatically inter
 - "Can you list all of the binaries included within LOLBAS?"
 - "List all living-off-the-land scripts covered by LOLBAS."
 
-# Example Output
+## Example Output
 
 <img width="764" height="892" alt="image" src="https://github.com/user-attachments/assets/9b02a95d-e2e8-4fab-a247-c104e703dfe6" />
