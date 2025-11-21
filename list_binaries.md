@@ -1,7 +1,6 @@
 The `list_binaries` MCP tool returns a list of all binaries/scripts found within the LOLBAS API.
 
 ## Prompt Guide
-You can use natural language prompts like:
 - "Can you list all of the binaries included within LOLBAS?"
 - "List all living-off-the-land scripts covered by LOLBAS."
 
